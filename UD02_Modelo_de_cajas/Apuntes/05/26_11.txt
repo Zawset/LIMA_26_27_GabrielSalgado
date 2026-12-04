@@ -1,0 +1,3 @@
+clear: left: Fuerza a que el elemento no comparta espacio a su izquierda con elementos flotantes
+       right: idem por la derecha
+       both:  idem a la izquierda y derecha

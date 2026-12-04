@@ -1,0 +1,23 @@
+·   Flex    ·
+
+display: flex  -> Convierte una caja en un contenedor flex que se dibuja como un elemento de bloque
+
+display: inline-flex  -> Convierte una caja en un contenedor flex que se dibuja como un elemento en linea
+
+¿Qué es un contenedor Flex?
+
+Un contenedor flex es una caja que empleamos para distribuir elementos en su interior de manera flexible
+
+Por defecto un contenedor flex distribuye sus elementos hijos horizontalmente, pero puede cambiarse su comportamiento para que lo haga en vertical
+
+flex-direction: row --> Distribuye los elementos hijo en horizontal (Valor por defecto) 
+flex-direction: row-reverse --> Distribuye los elementos hijo en horizontal empezando por el final (Valor por defecto) 
+flex-direction: column --> Distribuye los elementos hijo en vertical (Valor por defecto) 
+flex-direction: column-reverse --> Distribuye los elementos hijo en vertical empezando por el final (Valor por defecto) 
+
+Los hijos de un contenedor flex tienen libertad para crecer, y adaptan su tamaño al minimo que necesitan para mostrar su contenido.
+Este comportamiento se puede manipular en los hijos con las siguientes propiedades
+
+flex: basis --> Define el tamaño original de un elemento. Si no se dice nada se adapta a su contenido
+flex: grow  --> Ajusta la capacidad de crecer o ocupar espacio en un elemento (como si fuese un "gas") 
+flex: shrink --> Ajusta la capacidad de un elemento para encoger

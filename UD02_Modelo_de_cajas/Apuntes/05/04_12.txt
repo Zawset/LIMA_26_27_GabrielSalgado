@@ -1,0 +1,17 @@
+flex:1  --> Shorthand aplicado a los hijos de un contenedor flexible que indica 1 como 
+factor de crecimiento y capacidad para comprimir el elemento hasta min-content
+
+·   Los 2 ejes de Flex  ·
+
+Cuando definimos una caja como un contenedor flex, el modo de distribuir su contenido en el interior se basa en reglas distintas
+para cada eje
+
+*****·   Explicación para flex-direction:row     ·*****
+    |
+-------------------------------   ---> Eje principal row (Horizontal)
+    |
+    | ---> Eje secundario (vertical)
+    |
+
+Los elementos hijo se distribuyen a lo largo del eje principal ocupando solo el espacio que necesitan,
+comenzando por "flex-start" (la izquierda) y llenando el espacio del eje secundario (toman el 100% de la altura)
