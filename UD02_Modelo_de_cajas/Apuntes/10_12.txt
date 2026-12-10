@@ -1,0 +1,10 @@
+·   Propiedades aplicadas individualmente a los elementos hijos del contenedor flex ·
+
+Ya vistas:
+    flex-basis  |
+    flex-shrink |-- Para controlar el crecimiento y compresión de un elemento hijo
+    flex-grow   |
+                                           ┌ flexbasis ajustado a contenido
+    flex:1; ---> shorthand superutilizado--|
+                                           └ flex-grow: 1
+                                             flex-shrink habilitado --> valores numéricos 
